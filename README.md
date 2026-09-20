@@ -77,7 +77,7 @@ written anywhere in the source; no 32-bit registers wasting fabric.
 
 ## Platform Library
 
-Board-level facts live in `Fidelity.Platform/FPGA/Xilinx/Artix7/ArtyA7_100T/`:
+Board-level facts live in `Fidelity.Platform/Hardware/Products/Digilent/ArtyA7_100T/`:
 
 - `ArtyA7_100T.Bindings.clef`: physical pin descriptors and XDC constraint data
 - `ArtyA7_100T.Prelude.clef`: `Color`, `Mode`, `colorToRgbBits`, `isLedOn`,
