@@ -113,6 +113,8 @@ Rate persists after button release.
 
 ## Build
 
+The project selects the FPGA target in [HelloArty.fidproj](src/FPGA/HelloArty.fidproj). Check its sources with `clef check src/FPGA/HelloArty.fidproj` from the repository root. The following hardware workflow records the earlier Composer invocation and its generated Vivado scripts. It requires that toolchain and the physical board.
+
 ```
 Clef source
   -> CCS front-end
