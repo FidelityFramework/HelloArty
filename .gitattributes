@@ -1,1 +1,3 @@
-*.clef linguist-language=F# linguist-detectable=false
+*.clef text eol=lf
+*.clefx text eol=lf
+*.clefc text eol=lf
