@@ -13,7 +13,7 @@ template = "arty-a7"
 variant  = "ArtyA7_100T"
 
 [dependencies]
-platform = { path = "../../../Fidelity.Platform/Profiles/ArtyA7_HelloArty/Fidelity.Platform.fidproj" }
+platform = { path = "../../../Platform/Profiles/ArtyA7_HelloArty/Platform.fidproj" }
 
 [build]
 sources = [

@@ -1,6 +1,6 @@
 module HelloArty.Behavior
 
-open Fidelity.Platform.FPGA.Xilinx.Artix7.ArtyA7_100T.Prelude
+open Platform.FPGA.Xilinx.Artix7.ArtyA7_100T.Prelude
 open HelloArty.Contract
 
 /// Default wave cycle: 4 seconds for a full LED0→LED3 chase.
